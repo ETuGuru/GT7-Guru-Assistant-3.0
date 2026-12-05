@@ -2,16 +2,16 @@
 
 An experimental field map of the **368-byte Type C telemetry packet** from Gran Turismo 7. The map covers all 108 scalar entries at offsets `0x000–0x16F`, including fields whose meaning is still unknown. Offsets refer to a decrypted packet. The Type C extension starts at `0x158`. Earlier offsets are included so readers can interpret a complete capture.
 
-**Registro 3.27 · 5 dicembre 2026.** Il corpus locale comprende 64 registrazioni, 492.411 pacchetti e 11 modelli identificati. E.T.uGuru ha organizzato le prove, guidato le vetture, variato gli assetti e registrato la telemetria. L’analisi numerica, il confronto fra ipotesi e la redazione sono stati svolti con assistenza IA. Questa è una mappa sperimentale indipendente.
+**Field register 3.27, 5 December 2026.** The local dataset contains 492,411 packets from 64 recordings and 11 identified car models. E.T.uGuru designed the tests, drove the cars, changed the setups and recorded the telemetry. AI assisted with the numerical analysis, comparison of hypotheses and writing.
 
-| File | Contenuto |
+| File | Contents |
 | --- | --- |
-| [campi.csv](campi.csv) | 108 campi in ordine di offset, con tipo di lettura, unità, evidenze e limiti. Gli estremi sono inclusivi e i numeri multibyte sono little-endian. |
-| [flag.csv](flag.csv) | I 16 bit della parola uint16 a `0x08E–0x08F`. Le maschere si possono combinare. |
-| [codici.csv](codici.csv) | Come interpretare marce, superfici, ruote, stati della trasmissione, comandi e valori speciali. |
-| [categorie.csv](categorie.csv) | Le sette categorie ASCII, con esempi e conteggi locali. Il quarto byte è il terminatore NUL per le categorie documentate. |
+| [campi.csv](campi.csv) | The 108 fields in packet order, with data types, units, evidence and limits. Byte ranges are inclusive. Multibyte numbers use little-endian order. |
+| [flag.csv](flag.csv) | The 16 bits of the unsigned flag word at `0x08E-0x08F`. Multiple flags can be set at once. |
+| [codici.csv](codici.csv) | A guide to gear codes, surfaces, wheels, transmission states, controls and special values. |
+| [categorie.csv](categorie.csv) | Seven ASCII vehicle category codes, with examples and local packet counts. The fourth byte is the NUL terminator for the documented codes. |
 
-**Certo** significa verificato nel dominio descritto sulla riga. **Incerto** indica che resta aperta una parte essenziale dell’interpretazione. **Non attribuito** indica che manca un’assegnazione funzionale. Per i campi i conteggi sono rispettivamente 96, 3 e 9. Il livello di certezza dell’unità è indicato separatamente. Le sigle E seguite da un numero identificano le prove del progetto. AS/AD/PS/PD corrispondono a FL/FR/RL/RR.
+The source tables are in Italian. In the field map, **Certo** (96 fields) means verified under the conditions stated in that row. **Incerto** (3) means an essential part of the interpretation is still open. **Non attribuito** (9) means the function is unknown. Confidence in the unit is recorded separately. References such as E39 identify project experiments. The wheel labels AS, AD, PS and PD mean front left, front right, rear left and rear right, respectively.
 
 ## Three findings to reproduce
 
