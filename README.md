@@ -4,6 +4,8 @@ An experimental field map of the **368-byte Type C telemetry packet** from Gran 
 
 **Field register 3.27, 5 December 2026.** The local dataset contains 492,411 packets from 64 recordings and 11 identified car models. E.T.uGuru designed the tests, drove the cars, changed the setups and recorded the telemetry. AI assisted with the numerical analysis, comparison of hypotheses and writing.
 
+[Download Excel workbook](https://github.com/ETuGuru/GT7-Guru-Assistant-3.0/raw/refs/heads/main/GT7-Type-C-Telemetry.xlsx)
+
 | File | Contents |
 | --- | --- |
 | [fields.csv](fields.csv) | The 108 fields in packet order, with data types, units, evidence and limits. Byte ranges are inclusive. Multibyte numbers use little-endian order. |
