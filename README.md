@@ -6,12 +6,12 @@ An experimental field map of the **368-byte Type C telemetry packet** from Gran 
 
 | File | Contents |
 | --- | --- |
-| [campi.csv](campi.csv) | The 108 fields in packet order, with data types, units, evidence and limits. Byte ranges are inclusive. Multibyte numbers use little-endian order. |
-| [flag.csv](flag.csv) | The 16 bits of the unsigned flag word at `0x08E-0x08F`. Multiple flags can be set at once. |
-| [codici.csv](codici.csv) | A guide to gear codes, surfaces, wheels, transmission states, controls and special values. |
-| [categorie.csv](categorie.csv) | Seven ASCII vehicle category codes, with examples and local packet counts. The fourth byte is the NUL terminator for the documented codes. |
+| [fields.csv](fields.csv) | The 108 fields in packet order, with data types, units, evidence and limits. Byte ranges are inclusive. Multibyte numbers use little-endian order. |
+| [flags.csv](flags.csv) | The 16 bits of the unsigned flag word at `0x08E-0x08F`. Multiple flags can be set at once. |
+| [codes.csv](codes.csv) | A guide to gear codes, surfaces, wheels, transmission states, controls and special values. |
+| [categories.csv](categories.csv) | Seven ASCII vehicle category codes, with examples and local packet counts. The fourth byte is the NUL terminator for the documented codes. |
 
-The source tables are in Italian. In the field map, **Certo** (96 fields) means verified under the conditions stated in that row. **Incerto** (3) means an essential part of the interpretation is still open. **Non attribuito** (9) means the function is unknown. Confidence in the unit is recorded separately. References such as E39 identify project experiments. The wheel labels AS, AD, PS and PD mean front left, front right, rear left and rear right, respectively.
+**Verified** (96 fields) means the evidence supports the stated meaning under the conditions described in that row. **Uncertain** (3) means an essential part of the interpretation remains open. **Unassigned** (9) means the function is unknown. The field map reports confidence in the unit separately. References such as E39 identify project experiments. Wheel labels are relative to the driver: FL = front left, FR = front right, RL = rear left and RR = rear right.
 
 ## Three findings to reproduce
 

@@ -1,0 +1,8 @@
+code,hex_bytes,category,meaning,example,local_packets
+GR1,47 52 31 00,Gr.1,"Racing prototypes, including modern and historic endurance cars.",Mazda 787B ’91,38720
+GR2,47 52 32 00,Gr.2,"High-performance racing cars, including DTM and GT500 cars.",Audi RS 5 Turbo DTM ’19,35147
+GR3,47 52 33 00,Gr.3,"Grand touring racing cars, including GT3 and GTE cars.",Porsche 911 RSR (991) ’17,81464
+GR4,47 52 34 00,Gr.4,Production-based racing cars prepared for Gr.4.,Suzuki Swift Sport KATANA Edition Gr.4,0
+GRB,47 52 42 00,Gr.B,Rally or hill-climb cars classified as Gr.B in GT7.,Audi Sport quattro S1 Pikes Peak ’87,0
+GRN,47 52 4E 00,Gr.N,Category assigned to many road cars.,Alfa Romeo Giulia GTAm ’20,104491
+GRX,47 52 58 00,Gr.X,"Special category covering a wide range of vehicles, from concept cars to karts.",Škoda Vision Gran Turismo,231871

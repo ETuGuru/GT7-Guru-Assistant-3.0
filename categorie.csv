@@ -1,8 +1,0 @@
-codice,byte_hex,categoria,significato,esempio,pacchetti_locali
-GR1,47 52 31 00,Gr.1,"Prototipi da competizione, tra cui vetture endurance moderne e storiche.",Mazda 787B ’91,38720
-GR2,47 52 32 00,Gr.2,"Vetture da corsa ad alte prestazioni, tra cui DTM e GT500.",Audi RS 5 Turbo DTM ’19,35147
-GR3,47 52 33 00,Gr.3,"Gran turismo da competizione, tra cui vetture GT3 e GTE.",Porsche 911 RSR (991) ’17,81464
-GR4,47 52 34 00,Gr.4,"Vetture da competizione derivate dalla serie, preparate per la Gr.4.",Suzuki Swift Sport KATANA Edition Gr.4,0
-GRB,47 52 42 00,Gr.B,Vetture da rally o da salita classificate Gr.B da GT7.,Audi Sport quattro S1 Pikes Peak ’87,0
-GRN,47 52 4E 00,Gr.N,Categoria assegnata a molte vetture stradali.,Alfa Romeo Giulia GTAm ’20,104491
-GRX,47 52 58 00,Gr.X,"Categoria speciale che include vetture molto diverse, dai concept ai kart.",Škoda Vision Gran Turismo,231871
